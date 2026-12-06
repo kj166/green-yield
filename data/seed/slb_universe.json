@@ -1,0 +1,1684 @@
+{
+  "issuers": [
+    {
+      "issuer_id": "ENEL",
+      "issuer_name": "Enel Finance International N.V.",
+      "region": "Europe",
+      "country": "Italy",
+      "sector": "Utilities",
+      "credit_rating": "BBB+",
+      "estimated_abatement_capex_millions": 3800.0,
+      "sbti_aligned": true,
+      "scope3_material_excluded": false,
+      "notes": "Pioneering SLB issuer; missed 2023 Scope 1 intensity target (160 vs 148 gCO2eq/kWh), triggering +25 bps step-up across 10 tranches."
+    },
+    {
+      "issuer_id": "SKHYNIX",
+      "issuer_name": "SK Hynix Inc.",
+      "region": "APAC",
+      "country": "South Korea",
+      "sector": "Semiconductors",
+      "credit_rating": "BBB",
+      "estimated_abatement_capex_millions": 1950.0,
+      "sbti_aligned": false,
+      "scope3_material_excluded": true,
+      "notes": "Landmark APAC USD SLB with steep +75 bps step-up tied to Scope 1+2 emissions intensity reduction (-57% vs 2020)."
+    },
+    {
+      "issuer_id": "NWD",
+      "issuer_name": "New World Development (NWD MTN Ltd.)",
+      "region": "APAC",
+      "country": "Hong Kong",
+      "sector": "Real Estate",
+      "credit_rating": "BB-",
+      "estimated_abatement_capex_millions": 420.0,
+      "sbti_aligned": false,
+      "scope3_material_excluded": true,
+      "notes": "First USD SLB by a Hong Kong real estate developer; linked to 100% renewable power in Greater Bay Area rental properties."
+    },
+    {
+      "issuer_id": "ULTRATECH",
+      "issuer_name": "UltraTech Cement Ltd.",
+      "region": "APAC",
+      "country": "India",
+      "sector": "Materials",
+      "credit_rating": "BBB-",
+      "estimated_abatement_capex_millions": 680.0,
+      "sbti_aligned": true,
+      "scope3_material_excluded": false,
+      "notes": "Hard-to-abate APAC cement leader; late March 2030 observation leaves a very short 1-coupon penalty tail before Feb 2031 maturity."
+    },
+    {
+      "issuer_id": "SUZANO",
+      "issuer_name": "Suzano Austria GmbH",
+      "region": "Americas",
+      "country": "Brazil",
+      "sector": "Materials",
+      "credit_rating": "BBB-",
+      "estimated_abatement_capex_millions": 910.0,
+      "sbti_aligned": true,
+      "scope3_material_excluded": false,
+      "notes": "Real-world March 2026 SPT miss on Scope 1+2 intensity triggered +25 bps step-up from 3.75% to 4.00% effective July 2026."
+    },
+    {
+      "issuer_id": "HOLCIM",
+      "issuer_name": "Holcim Finance (Luxembourg) S.A.",
+      "region": "Europe",
+      "country": "Switzerland",
+      "sector": "Materials",
+      "credit_rating": "BBB+",
+      "estimated_abatement_capex_millions": 1450.0,
+      "sbti_aligned": true,
+      "scope3_material_excluded": false,
+      "notes": "EUR benchmark cement SLB with 75 bps step-up tested Dec 2030 just 4 months prior to April 2031 maturity."
+    },
+    {
+      "issuer_id": "CHANEL",
+      "issuer_name": "Chanel Ceres plc",
+      "region": "Europe",
+      "country": "France",
+      "sector": "Consumer Luxury",
+      "credit_rating": "A+",
+      "estimated_abatement_capex_millions": 520.0,
+      "sbti_aligned": true,
+      "scope3_material_excluded": false,
+      "notes": "High-grade EUR SLB using a redemption premium payout (+75 bps equiv) at maturity rather than intermediate coupon step-up."
+    },
+    {
+      "issuer_id": "TESCO",
+      "issuer_name": "Tesco Corporate Treasury Services plc",
+      "region": "Europe",
+      "country": "United Kingdom",
+      "sector": "Retail",
+      "credit_rating": "BBB-",
+      "estimated_abatement_capex_millions": 340.0,
+      "sbti_aligned": true,
+      "scope3_material_excluded": true,
+      "notes": "EUR grocery retail SLB tied to Scope 1+2 absolute reduction (-60% by FY2025/26 vs 2015/16 baseline)."
+    },
+    {
+      "issuer_id": "JBS",
+      "issuer_name": "JBS USA Lux S.A.",
+      "region": "Americas",
+      "country": "Brazil/USA",
+      "sector": "Food & Agriculture",
+      "credit_rating": "BBB-",
+      "estimated_abatement_capex_millions": 1150.0,
+      "sbti_aligned": false,
+      "scope3_material_excluded": true,
+      "notes": "Controversial SLB where Scope 3 livestock/land-use emissions (>90% of footprint) are excluded from the bond KPI."
+    },
+    {
+      "issuer_id": "TEVA",
+      "issuer_name": "Teva Pharmaceutical Finance Netherlands III B.V.",
+      "region": "Americas",
+      "country": "Israel/USA",
+      "sector": "Healthcare",
+      "credit_rating": "BB",
+      "estimated_abatement_capex_millions": 290.0,
+      "sbti_aligned": true,
+      "scope3_material_excluded": false,
+      "notes": "High-yield callable SLB with first par call date (2028-09-15) preceding the step-up effective date (2029-03-15)."
+    }
+  ],
+  "slb_bonds": [
+    {
+      "isin": "US29278GAQ10",
+      "issuer_id": "ENEL",
+      "issuer_name": "Enel Finance International N.V.",
+      "sector": "Utilities",
+      "currency": "USD",
+      "issue_date": "2021-07-12",
+      "maturity_date": "2041-07-12",
+      "coupon_rate": 0.02875,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": 1000.0,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null,
+      "spts": [
+        {
+          "kpi_name": "Scope 1 GHG Emissions Intensity",
+          "kpi_unit": "gCO2eq/kWh",
+          "baseline_year": 2017,
+          "baseline_value": 411.0,
+          "target_value": 148.0,
+          "direction": "decrease",
+          "target_observation_date": "2023-12-31",
+          "step_up_bps": 25.0,
+          "step_up_effective_date": "2024-07-12",
+          "payout_type": "coupon_step_up",
+          "citations": [
+            {
+              "document_title": "Enel Sustainability-Linked Financing Framework (2021)",
+              "document_url": null,
+              "page_number": 8,
+              "verbatim_quote": "Scope 1 GHG emissions intensity equal to or lower than 148 gCO2eq/kWh by 31 December 2023; failure triggers +25 bps step-up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "isin": "USY8085FBK58",
+      "issuer_id": "SKHYNIX",
+      "issuer_name": "SK Hynix Inc.",
+      "sector": "Semiconductors",
+      "currency": "USD",
+      "issue_date": "2023-01-17",
+      "maturity_date": "2028-01-17",
+      "coupon_rate": 0.06375,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": 1000.0,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null,
+      "spts": [
+        {
+          "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+          "kpi_unit": "Index (2020=100)",
+          "baseline_year": 2020,
+          "baseline_value": 100.0,
+          "target_value": 43.0,
+          "direction": "decrease",
+          "target_observation_date": "2026-12-31",
+          "step_up_bps": 75.0,
+          "step_up_effective_date": "2027-01-17",
+          "payout_type": "coupon_step_up",
+          "citations": [
+            {
+              "document_title": "SK Hynix Sustainability-Linked Bond Offering Circular (2023)",
+              "document_url": null,
+              "page_number": 19,
+              "verbatim_quote": "Reduce Scope 1 and Scope 2 greenhouse gas emissions intensity by 57% by 2026 vs 2020 baseline; 75 bps step-up on trigger event."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "isin": "XS2243641770",
+      "issuer_id": "NWD",
+      "issuer_name": "New World Development (NWD MTN Ltd.)",
+      "sector": "Real Estate",
+      "currency": "USD",
+      "issue_date": "2021-01-14",
+      "maturity_date": "2031-01-14",
+      "coupon_rate": 0.0375,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": 200.0,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null,
+      "spts": [
+        {
+          "kpi_name": "GBA Rental Renewable Electricity Share",
+          "kpi_unit": "% Renewable",
+          "baseline_year": 2020,
+          "baseline_value": 18.0,
+          "target_value": 100.0,
+          "direction": "increase",
+          "target_observation_date": "2026-06-30",
+          "step_up_bps": 25.0,
+          "step_up_effective_date": "2026-07-14",
+          "payout_type": "coupon_step_up",
+          "citations": [
+            {
+              "document_title": "New World Development Sustainability-Linked Bond Framework (2021)",
+              "document_url": null,
+              "page_number": 11,
+              "verbatim_quote": "Achieve 100% renewable energy for Greater Bay Area rental properties by FY2025/26; penalty equivalent to 25 bps per annum."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "isin": "USY9048BAA18",
+      "issuer_id": "ULTRATECH",
+      "issuer_name": "UltraTech Cement Ltd.",
+      "sector": "Materials",
+      "currency": "USD",
+      "issue_date": "2021-02-16",
+      "maturity_date": "2031-02-16",
+      "coupon_rate": 0.028,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": 400.0,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null,
+      "spts": [
+        {
+          "kpi_name": "Scope 1 Net CO2 Emissions Intensity",
+          "kpi_unit": "kgCO2/t.cem",
+          "baseline_year": 2017,
+          "baseline_value": 612.0,
+          "target_value": 557.0,
+          "direction": "decrease",
+          "target_observation_date": "2030-03-31",
+          "step_up_bps": 75.0,
+          "step_up_effective_date": "2030-08-16",
+          "payout_type": "coupon_step_up",
+          "citations": [
+            {
+              "document_title": "UltraTech Cement Sustainability-Linked Financing Framework (2021)",
+              "document_url": null,
+              "page_number": 14,
+              "verbatim_quote": "Reduce Scope 1 net CO2 emissions to 557 kgCO2/tonne of cementitious material by 31 March 2030 or incur 75 bps coupon step-up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "isin": "US87034CAB41",
+      "issuer_id": "SUZANO",
+      "issuer_name": "Suzano Austria GmbH",
+      "sector": "Materials",
+      "currency": "USD",
+      "issue_date": "2020-09-14",
+      "maturity_date": "2031-07-15",
+      "coupon_rate": 0.0375,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": 750.0,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null,
+      "spts": [
+        {
+          "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+          "kpi_unit": "tCO2e/t.prod",
+          "baseline_year": 2015,
+          "baseline_value": 0.214,
+          "target_value": 0.19,
+          "direction": "decrease",
+          "target_observation_date": "2025-12-31",
+          "step_up_bps": 25.0,
+          "step_up_effective_date": "2026-07-15",
+          "payout_type": "coupon_step_up",
+          "citations": [
+            {
+              "document_title": "Suzano Sustainability-Linked Bond Supplement & March 2026 Trigger Notice",
+              "document_url": null,
+              "page_number": 6,
+              "verbatim_quote": "Failure to achieve 0.190 tCO2e/tonne by FY2025 increases the 3.750% interest rate by +25 bps to 4.000% effective 15 July 2026."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "isin": "XS2261215011",
+      "issuer_id": "HOLCIM",
+      "issuer_name": "Holcim Finance (Luxembourg) S.A.",
+      "sector": "Materials",
+      "currency": "EUR",
+      "issue_date": "2020-11-23",
+      "maturity_date": "2031-04-29",
+      "coupon_rate": 0.005,
+      "frequency": 1,
+      "day_count": "ACT/ACT (ICMA)",
+      "face_value": 100.0,
+      "amount_issued_millions": 850.0,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null,
+      "spts": [
+        {
+          "kpi_name": "Scope 1 Net CO2 Emissions Intensity",
+          "kpi_unit": "kgCO2/t.cem",
+          "baseline_year": 2018,
+          "baseline_value": 561.0,
+          "target_value": 475.0,
+          "direction": "decrease",
+          "target_observation_date": "2030-12-31",
+          "step_up_bps": 75.0,
+          "step_up_effective_date": "2031-04-29",
+          "payout_type": "coupon_step_up",
+          "citations": [
+            {
+              "document_title": "Holcim Sustainability-Linked Financing Framework (2020)",
+              "document_url": null,
+              "page_number": 12,
+              "verbatim_quote": "Net CO2 emissions of 475 kg per tonne of cementitious material or lower by 31 December 2030; 75 bps step-up payable on final period."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "isin": "XS2239845253",
+      "issuer_id": "CHANEL",
+      "issuer_name": "Chanel Ceres plc",
+      "sector": "Consumer Luxury",
+      "currency": "EUR",
+      "issue_date": "2020-09-30",
+      "maturity_date": "2031-07-31",
+      "coupon_rate": 0.01,
+      "frequency": 1,
+      "day_count": "ACT/ACT (ICMA)",
+      "face_value": 100.0,
+      "amount_issued_millions": 300.0,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null,
+      "spts": [
+        {
+          "kpi_name": "Scope 1 & 2 Absolute GHG Emissions",
+          "kpi_unit": "ktCO2e",
+          "baseline_year": 2018,
+          "baseline_value": 110.0,
+          "target_value": 55.0,
+          "direction": "decrease",
+          "target_observation_date": "2030-12-31",
+          "step_up_bps": 75.0,
+          "step_up_effective_date": "2031-07-31",
+          "payout_type": "redemption_premium",
+          "citations": [
+            {
+              "document_title": "Chanel Sustainability-Linked Bond Prospectus (2020)",
+              "document_url": null,
+              "page_number": 22,
+              "verbatim_quote": "50% absolute Scope 1 & 2 GHG reduction by 2030; non-achievement triggers 0.75% redemption premium at 2031 maturity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "isin": "XS2297594333",
+      "issuer_id": "TESCO",
+      "issuer_name": "Tesco Corporate Treasury Services plc",
+      "sector": "Retail",
+      "currency": "EUR",
+      "issue_date": "2021-01-27",
+      "maturity_date": "2027-07-27",
+      "coupon_rate": 0.00375,
+      "frequency": 1,
+      "day_count": "ACT/ACT (ICMA)",
+      "face_value": 100.0,
+      "amount_issued_millions": 750.0,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null,
+      "spts": [
+        {
+          "kpi_name": "Scope 1 & 2 Absolute GHG Emissions",
+          "kpi_unit": "ktCO2e",
+          "baseline_year": 2015,
+          "baseline_value": 2450.0,
+          "target_value": 980.0,
+          "direction": "decrease",
+          "target_observation_date": "2026-02-28",
+          "step_up_bps": 25.0,
+          "step_up_effective_date": "2026-07-27",
+          "payout_type": "coupon_step_up",
+          "citations": [
+            {
+              "document_title": "Tesco Sustainability-Linked Bond Framework (2021)",
+              "document_url": null,
+              "page_number": 9,
+              "verbatim_quote": "Reduce absolute Scope 1 and 2 GHG emissions by 60% by FY2025/26 vs 2015/16 baseline; +25 bps coupon step-up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "isin": "US46590XAP15",
+      "issuer_id": "JBS",
+      "issuer_name": "JBS USA Lux S.A.",
+      "sector": "Food & Agriculture",
+      "currency": "USD",
+      "issue_date": "2021-11-18",
+      "maturity_date": "2032-05-15",
+      "coupon_rate": 0.03,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": 1000.0,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null,
+      "spts": [
+        {
+          "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+          "kpi_unit": "tCO2e/t.prod",
+          "baseline_year": 2019,
+          "baseline_value": 0.38,
+          "target_value": 0.266,
+          "direction": "decrease",
+          "target_observation_date": "2030-12-31",
+          "step_up_bps": 25.0,
+          "step_up_effective_date": "2031-05-15",
+          "payout_type": "coupon_step_up",
+          "citations": [
+            {
+              "document_title": "JBS Sustainability-Linked Bond Offering Memorandum (2021)",
+              "document_url": null,
+              "page_number": 16,
+              "verbatim_quote": "Reduce Scope 1 and Scope 2 GHG intensity by 30% by 2030 vs 2019 baseline; +25 bps step-up per annum."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "isin": "US88167AAS06",
+      "issuer_id": "TEVA",
+      "issuer_name": "Teva Pharmaceutical Finance Netherlands III B.V.",
+      "sector": "Healthcare",
+      "currency": "USD",
+      "issue_date": "2023-03-09",
+      "maturity_date": "2029-09-15",
+      "coupon_rate": 0.07875,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": 600.0,
+      "callable": true,
+      "first_call_date": "2028-09-15",
+      "call_price": 100.0,
+      "spts": [
+        {
+          "kpi_name": "Absolute Scope 1 & 2 GHG Emissions",
+          "kpi_unit": "ktCO2e",
+          "baseline_year": 2019,
+          "baseline_value": 820.0,
+          "target_value": 492.0,
+          "direction": "decrease",
+          "target_observation_date": "2028-12-31",
+          "step_up_bps": 25.0,
+          "step_up_effective_date": "2029-03-15",
+          "payout_type": "coupon_step_up",
+          "citations": [
+            {
+              "document_title": "Teva Sustainability-Linked Senior Notes Prospectus (2023)",
+              "document_url": null,
+              "page_number": 31,
+              "verbatim_quote": "Reduce absolute Scope 1 and 2 emissions by 40% by 2028; 25 bps step-up effective March 2029 unless redeemed prior."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vanilla_bonds": [
+    {
+      "isin": "US29278GAL01",
+      "issuer_id": "ENEL",
+      "issuer_name": "Enel Finance International N.V.",
+      "sector": "Utilities",
+      "currency": "USD",
+      "issue_date": "2020-07-12",
+      "maturity_date": "2035-07-12",
+      "coupon_rate": 0.035,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "US29278GAR02",
+      "issuer_id": "ENEL",
+      "issuer_name": "Enel Finance International N.V.",
+      "sector": "Utilities",
+      "currency": "USD",
+      "issue_date": "2021-07-12",
+      "maturity_date": "2045-07-12",
+      "coupon_rate": 0.0425,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "USY8085FBJ01",
+      "issuer_id": "SKHYNIX",
+      "issuer_name": "SK Hynix Inc.",
+      "sector": "Semiconductors",
+      "currency": "USD",
+      "issue_date": "2022-06-17",
+      "maturity_date": "2027-06-17",
+      "coupon_rate": 0.0625,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "USY8085FBL02",
+      "issuer_id": "SKHYNIX",
+      "issuer_name": "SK Hynix Inc.",
+      "sector": "Semiconductors",
+      "currency": "USD",
+      "issue_date": "2023-01-17",
+      "maturity_date": "2030-01-17",
+      "coupon_rate": 0.065,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "XS2243641701",
+      "issuer_id": "NWD",
+      "issuer_name": "New World Development (NWD MTN Ltd.)",
+      "sector": "Real Estate",
+      "currency": "USD",
+      "issue_date": "2019-01-14",
+      "maturity_date": "2029-01-14",
+      "coupon_rate": 0.04125,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "XS2243641802",
+      "issuer_id": "NWD",
+      "issuer_name": "New World Development (NWD MTN Ltd.)",
+      "sector": "Real Estate",
+      "currency": "USD",
+      "issue_date": "2021-01-14",
+      "maturity_date": "2033-01-14",
+      "coupon_rate": 0.045,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "USY9048BAB01",
+      "issuer_id": "ULTRATECH",
+      "issuer_name": "UltraTech Cement Ltd.",
+      "sector": "Materials",
+      "currency": "USD",
+      "issue_date": "2020-02-16",
+      "maturity_date": "2029-02-16",
+      "coupon_rate": 0.0325,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "USY9048BAC02",
+      "issuer_id": "ULTRATECH",
+      "issuer_name": "UltraTech Cement Ltd.",
+      "sector": "Materials",
+      "currency": "USD",
+      "issue_date": "2021-02-16",
+      "maturity_date": "2033-02-16",
+      "coupon_rate": 0.0375,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "US87034CAA01",
+      "issuer_id": "SUZANO",
+      "issuer_name": "Suzano Austria GmbH",
+      "sector": "Materials",
+      "currency": "USD",
+      "issue_date": "2019-07-15",
+      "maturity_date": "2029-07-15",
+      "coupon_rate": 0.05,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "US87034CAC02",
+      "issuer_id": "SUZANO",
+      "issuer_name": "Suzano Austria GmbH",
+      "sector": "Materials",
+      "currency": "USD",
+      "issue_date": "2021-07-15",
+      "maturity_date": "2033-07-15",
+      "coupon_rate": 0.055,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "XS2261215001",
+      "issuer_id": "HOLCIM",
+      "issuer_name": "Holcim Finance (Luxembourg) S.A.",
+      "sector": "Materials",
+      "currency": "EUR",
+      "issue_date": "2019-04-29",
+      "maturity_date": "2029-04-29",
+      "coupon_rate": 0.0175,
+      "frequency": 1,
+      "day_count": "ACT/ACT (ICMA)",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "XS2261215102",
+      "issuer_id": "HOLCIM",
+      "issuer_name": "Holcim Finance (Luxembourg) S.A.",
+      "sector": "Materials",
+      "currency": "EUR",
+      "issue_date": "2021-04-29",
+      "maturity_date": "2033-04-29",
+      "coupon_rate": 0.0225,
+      "frequency": 1,
+      "day_count": "ACT/ACT (ICMA)",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "XS2239845101",
+      "issuer_id": "CHANEL",
+      "issuer_name": "Chanel Ceres plc",
+      "sector": "Consumer Luxury",
+      "currency": "EUR",
+      "issue_date": "2020-07-31",
+      "maturity_date": "2029-07-31",
+      "coupon_rate": 0.0125,
+      "frequency": 1,
+      "day_count": "ACT/ACT (ICMA)",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "XS2239845302",
+      "issuer_id": "CHANEL",
+      "issuer_name": "Chanel Ceres plc",
+      "sector": "Consumer Luxury",
+      "currency": "EUR",
+      "issue_date": "2021-07-31",
+      "maturity_date": "2033-07-31",
+      "coupon_rate": 0.01625,
+      "frequency": 1,
+      "day_count": "ACT/ACT (ICMA)",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "XS2297594301",
+      "issuer_id": "TESCO",
+      "issuer_name": "Tesco Corporate Treasury Services plc",
+      "sector": "Retail",
+      "currency": "EUR",
+      "issue_date": "2020-02-27",
+      "maturity_date": "2027-02-27",
+      "coupon_rate": 0.01375,
+      "frequency": 1,
+      "day_count": "ACT/ACT (ICMA)",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "XS2297594402",
+      "issuer_id": "TESCO",
+      "issuer_name": "Tesco Corporate Treasury Services plc",
+      "sector": "Retail",
+      "currency": "EUR",
+      "issue_date": "2021-07-27",
+      "maturity_date": "2028-07-27",
+      "coupon_rate": 0.01875,
+      "frequency": 1,
+      "day_count": "ACT/ACT (ICMA)",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "US46590XAN01",
+      "issuer_id": "JBS",
+      "issuer_name": "JBS USA Lux S.A.",
+      "sector": "Food & Agriculture",
+      "currency": "USD",
+      "issue_date": "2020-05-15",
+      "maturity_date": "2030-05-15",
+      "coupon_rate": 0.03625,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "US46590XAQ02",
+      "issuer_id": "JBS",
+      "issuer_name": "JBS USA Lux S.A.",
+      "sector": "Food & Agriculture",
+      "currency": "USD",
+      "issue_date": "2022-05-15",
+      "maturity_date": "2034-05-15",
+      "coupon_rate": 0.04375,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "US88167AAQ01",
+      "issuer_id": "TEVA",
+      "issuer_name": "Teva Pharmaceutical Finance Netherlands III B.V.",
+      "sector": "Healthcare",
+      "currency": "USD",
+      "issue_date": "2021-05-15",
+      "maturity_date": "2028-05-15",
+      "coupon_rate": 0.0675,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    },
+    {
+      "isin": "US88167AAT02",
+      "issuer_id": "TEVA",
+      "issuer_name": "Teva Pharmaceutical Finance Netherlands III B.V.",
+      "sector": "Healthcare",
+      "currency": "USD",
+      "issue_date": "2023-09-15",
+      "maturity_date": "2031-09-15",
+      "coupon_rate": 0.08125,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100.0,
+      "amount_issued_millions": null,
+      "callable": false,
+      "first_call_date": null,
+      "call_price": null
+    }
+  ],
+  "quotes": [
+    {
+      "isin": "US29278GAQ10",
+      "quote_date": "2026-12-03",
+      "clean_price": 64.6699,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "USY8085FBK58",
+      "quote_date": "2026-12-03",
+      "clean_price": 100.3973,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "XS2243641770",
+      "quote_date": "2026-12-03",
+      "clean_price": 79.2006,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "USY9048BAA18",
+      "quote_date": "2026-12-03",
+      "clean_price": 86.8616,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "US87034CAB41",
+      "quote_date": "2026-12-03",
+      "clean_price": 87.9937,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "XS2261215011",
+      "quote_date": "2026-12-03",
+      "clean_price": 85.94,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "XS2239845253",
+      "quote_date": "2026-12-03",
+      "clean_price": 88.3884,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "XS2297594333",
+      "quote_date": "2026-12-03",
+      "clean_price": 97.8882,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "US46590XAP15",
+      "quote_date": "2026-12-03",
+      "clean_price": 82.8254,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "US88167AAS06",
+      "quote_date": "2026-12-03",
+      "clean_price": 99.8304,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "US29278GAL01",
+      "quote_date": "2026-12-03",
+      "clean_price": 81.637,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "US29278GAR02",
+      "quote_date": "2026-12-03",
+      "clean_price": 72.7581,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "USY8085FBJ01",
+      "quote_date": "2026-12-03",
+      "clean_price": 100.2382,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "USY8085FBL02",
+      "quote_date": "2026-12-03",
+      "clean_price": 100.5773,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "XS2243641701",
+      "quote_date": "2026-12-03",
+      "clean_price": 89.4884,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "XS2243641802",
+      "quote_date": "2026-12-03",
+      "clean_price": 74.729,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "USY9048BAB01",
+      "quote_date": "2026-12-03",
+      "clean_price": 93.6163,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "USY9048BAC02",
+      "quote_date": "2026-12-03",
+      "clean_price": 85.5317,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "US87034CAA01",
+      "quote_date": "2026-12-03",
+      "clean_price": 96.1044,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "US87034CAC02",
+      "quote_date": "2026-12-03",
+      "clean_price": 92.6183,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "XS2261215001",
+      "quote_date": "2026-12-03",
+      "clean_price": 94.8911,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "XS2261215102",
+      "quote_date": "2026-12-03",
+      "clean_price": 88.9161,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "XS2239845101",
+      "quote_date": "2026-12-03",
+      "clean_price": 93.69,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "XS2239845302",
+      "quote_date": "2026-12-03",
+      "clean_price": 86.2056,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "XS2297594301",
+      "quote_date": "2026-12-03",
+      "clean_price": 99.5011,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "XS2297594402",
+      "quote_date": "2026-12-03",
+      "clean_price": 96.6466,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "US46590XAN01",
+      "quote_date": "2026-12-03",
+      "clean_price": 90.5365,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "US46590XAQ02",
+      "quote_date": "2026-12-03",
+      "clean_price": 84.5297,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "US88167AAQ01",
+      "quote_date": "2026-12-03",
+      "clean_price": 98.8158,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    },
+    {
+      "isin": "US88167AAT02",
+      "quote_date": "2026-12-03",
+      "clean_price": 100.2338,
+      "source": "CALIBRATED_BENCHMARK",
+      "is_indicative": true
+    }
+  ],
+  "emissions_history": [
+    {
+      "issuer_id": "ENEL",
+      "year": 2017,
+      "kpi_name": "Scope 1 GHG Emissions Intensity",
+      "kpi_unit": "gCO2eq/kWh",
+      "value": 411.0,
+      "verified": true,
+      "source": "Enel Sustainability Report"
+    },
+    {
+      "issuer_id": "ENEL",
+      "year": 2019,
+      "kpi_name": "Scope 1 GHG Emissions Intensity",
+      "kpi_unit": "gCO2eq/kWh",
+      "value": 296.0,
+      "verified": true,
+      "source": "Enel Sustainability Report"
+    },
+    {
+      "issuer_id": "ENEL",
+      "year": 2020,
+      "kpi_name": "Scope 1 GHG Emissions Intensity",
+      "kpi_unit": "gCO2eq/kWh",
+      "value": 214.0,
+      "verified": true,
+      "source": "Enel Sustainability Report"
+    },
+    {
+      "issuer_id": "ENEL",
+      "year": 2021,
+      "kpi_name": "Scope 1 GHG Emissions Intensity",
+      "kpi_unit": "gCO2eq/kWh",
+      "value": 227.0,
+      "verified": true,
+      "source": "Enel Sustainability Report"
+    },
+    {
+      "issuer_id": "ENEL",
+      "year": 2022,
+      "kpi_name": "Scope 1 GHG Emissions Intensity",
+      "kpi_unit": "gCO2eq/kWh",
+      "value": 229.0,
+      "verified": true,
+      "source": "Enel Sustainability Report"
+    },
+    {
+      "issuer_id": "ENEL",
+      "year": 2023,
+      "kpi_name": "Scope 1 GHG Emissions Intensity",
+      "kpi_unit": "gCO2eq/kWh",
+      "value": 160.0,
+      "verified": true,
+      "source": "Enel Sustainability Report"
+    },
+    {
+      "issuer_id": "ENEL",
+      "year": 2024,
+      "kpi_name": "Scope 1 GHG Emissions Intensity",
+      "kpi_unit": "gCO2eq/kWh",
+      "value": 145.0,
+      "verified": true,
+      "source": "Enel Sustainability Report"
+    },
+    {
+      "issuer_id": "SKHYNIX",
+      "year": 2020,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "Index (2020=100)",
+      "value": 100.0,
+      "verified": true,
+      "source": "SK Hynix Sustainability Report"
+    },
+    {
+      "issuer_id": "SKHYNIX",
+      "year": 2021,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "Index (2020=100)",
+      "value": 91.5,
+      "verified": true,
+      "source": "SK Hynix Sustainability Report"
+    },
+    {
+      "issuer_id": "SKHYNIX",
+      "year": 2022,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "Index (2020=100)",
+      "value": 84.0,
+      "verified": true,
+      "source": "SK Hynix Sustainability Report"
+    },
+    {
+      "issuer_id": "SKHYNIX",
+      "year": 2023,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "Index (2020=100)",
+      "value": 78.2,
+      "verified": true,
+      "source": "SK Hynix Sustainability Report"
+    },
+    {
+      "issuer_id": "SKHYNIX",
+      "year": 2024,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "Index (2020=100)",
+      "value": 69.5,
+      "verified": true,
+      "source": "SK Hynix Sustainability Report"
+    },
+    {
+      "issuer_id": "SKHYNIX",
+      "year": 2025,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "Index (2020=100)",
+      "value": 61.0,
+      "verified": true,
+      "source": "SK Hynix Sustainability Report"
+    },
+    {
+      "issuer_id": "NWD",
+      "year": 2020,
+      "kpi_name": "GBA Rental Renewable Electricity Share",
+      "kpi_unit": "% Renewable",
+      "value": 18.0,
+      "verified": true,
+      "source": "NWD Sustainability Report"
+    },
+    {
+      "issuer_id": "NWD",
+      "year": 2021,
+      "kpi_name": "GBA Rental Renewable Electricity Share",
+      "kpi_unit": "% Renewable",
+      "value": 26.0,
+      "verified": true,
+      "source": "NWD Sustainability Report"
+    },
+    {
+      "issuer_id": "NWD",
+      "year": 2022,
+      "kpi_name": "GBA Rental Renewable Electricity Share",
+      "kpi_unit": "% Renewable",
+      "value": 38.0,
+      "verified": true,
+      "source": "NWD Sustainability Report"
+    },
+    {
+      "issuer_id": "NWD",
+      "year": 2023,
+      "kpi_name": "GBA Rental Renewable Electricity Share",
+      "kpi_unit": "% Renewable",
+      "value": 54.0,
+      "verified": true,
+      "source": "NWD Sustainability Report"
+    },
+    {
+      "issuer_id": "NWD",
+      "year": 2024,
+      "kpi_name": "GBA Rental Renewable Electricity Share",
+      "kpi_unit": "% Renewable",
+      "value": 71.0,
+      "verified": true,
+      "source": "NWD Sustainability Report"
+    },
+    {
+      "issuer_id": "NWD",
+      "year": 2025,
+      "kpi_name": "GBA Rental Renewable Electricity Share",
+      "kpi_unit": "% Renewable",
+      "value": 88.0,
+      "verified": true,
+      "source": "NWD Sustainability Report"
+    },
+    {
+      "issuer_id": "ULTRATECH",
+      "year": 2019,
+      "kpi_name": "Scope 1 Net CO2 Emissions Intensity",
+      "kpi_unit": "kgCO2/t.cem",
+      "value": 605.0,
+      "verified": true,
+      "source": "UltraTech Integrated Report"
+    },
+    {
+      "issuer_id": "ULTRATECH",
+      "year": 2020,
+      "kpi_name": "Scope 1 Net CO2 Emissions Intensity",
+      "kpi_unit": "kgCO2/t.cem",
+      "value": 598.0,
+      "verified": true,
+      "source": "UltraTech Integrated Report"
+    },
+    {
+      "issuer_id": "ULTRATECH",
+      "year": 2021,
+      "kpi_name": "Scope 1 Net CO2 Emissions Intensity",
+      "kpi_unit": "kgCO2/t.cem",
+      "value": 590.0,
+      "verified": true,
+      "source": "UltraTech Integrated Report"
+    },
+    {
+      "issuer_id": "ULTRATECH",
+      "year": 2022,
+      "kpi_name": "Scope 1 Net CO2 Emissions Intensity",
+      "kpi_unit": "kgCO2/t.cem",
+      "value": 584.0,
+      "verified": true,
+      "source": "UltraTech Integrated Report"
+    },
+    {
+      "issuer_id": "ULTRATECH",
+      "year": 2023,
+      "kpi_name": "Scope 1 Net CO2 Emissions Intensity",
+      "kpi_unit": "kgCO2/t.cem",
+      "value": 579.0,
+      "verified": true,
+      "source": "UltraTech Integrated Report"
+    },
+    {
+      "issuer_id": "ULTRATECH",
+      "year": 2024,
+      "kpi_name": "Scope 1 Net CO2 Emissions Intensity",
+      "kpi_unit": "kgCO2/t.cem",
+      "value": 573.0,
+      "verified": true,
+      "source": "UltraTech Integrated Report"
+    },
+    {
+      "issuer_id": "ULTRATECH",
+      "year": 2025,
+      "kpi_name": "Scope 1 Net CO2 Emissions Intensity",
+      "kpi_unit": "kgCO2/t.cem",
+      "value": 568.0,
+      "verified": true,
+      "source": "UltraTech Integrated Report"
+    },
+    {
+      "issuer_id": "SUZANO",
+      "year": 2019,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "tCO2e/t.prod",
+      "value": 0.208,
+      "verified": true,
+      "source": "Suzano SLB Progress Report"
+    },
+    {
+      "issuer_id": "SUZANO",
+      "year": 2020,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "tCO2e/t.prod",
+      "value": 0.204,
+      "verified": true,
+      "source": "Suzano SLB Progress Report"
+    },
+    {
+      "issuer_id": "SUZANO",
+      "year": 2021,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "tCO2e/t.prod",
+      "value": 0.201,
+      "verified": true,
+      "source": "Suzano SLB Progress Report"
+    },
+    {
+      "issuer_id": "SUZANO",
+      "year": 2022,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "tCO2e/t.prod",
+      "value": 0.199,
+      "verified": true,
+      "source": "Suzano SLB Progress Report"
+    },
+    {
+      "issuer_id": "SUZANO",
+      "year": 2023,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "tCO2e/t.prod",
+      "value": 0.197,
+      "verified": true,
+      "source": "Suzano SLB Progress Report"
+    },
+    {
+      "issuer_id": "SUZANO",
+      "year": 2024,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "tCO2e/t.prod",
+      "value": 0.195,
+      "verified": true,
+      "source": "Suzano SLB Progress Report"
+    },
+    {
+      "issuer_id": "SUZANO",
+      "year": 2025,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "tCO2e/t.prod",
+      "value": 0.194,
+      "verified": true,
+      "source": "Suzano SLB Progress Report"
+    },
+    {
+      "issuer_id": "HOLCIM",
+      "year": 2019,
+      "kpi_name": "Scope 1 Net CO2 Emissions Intensity",
+      "kpi_unit": "kgCO2/t.cem",
+      "value": 555.0,
+      "verified": true,
+      "source": "Holcim Climate Report"
+    },
+    {
+      "issuer_id": "HOLCIM",
+      "year": 2020,
+      "kpi_name": "Scope 1 Net CO2 Emissions Intensity",
+      "kpi_unit": "kgCO2/t.cem",
+      "value": 547.0,
+      "verified": true,
+      "source": "Holcim Climate Report"
+    },
+    {
+      "issuer_id": "HOLCIM",
+      "year": 2021,
+      "kpi_name": "Scope 1 Net CO2 Emissions Intensity",
+      "kpi_unit": "kgCO2/t.cem",
+      "value": 538.0,
+      "verified": true,
+      "source": "Holcim Climate Report"
+    },
+    {
+      "issuer_id": "HOLCIM",
+      "year": 2022,
+      "kpi_name": "Scope 1 Net CO2 Emissions Intensity",
+      "kpi_unit": "kgCO2/t.cem",
+      "value": 530.0,
+      "verified": true,
+      "source": "Holcim Climate Report"
+    },
+    {
+      "issuer_id": "HOLCIM",
+      "year": 2023,
+      "kpi_name": "Scope 1 Net CO2 Emissions Intensity",
+      "kpi_unit": "kgCO2/t.cem",
+      "value": 522.0,
+      "verified": true,
+      "source": "Holcim Climate Report"
+    },
+    {
+      "issuer_id": "HOLCIM",
+      "year": 2024,
+      "kpi_name": "Scope 1 Net CO2 Emissions Intensity",
+      "kpi_unit": "kgCO2/t.cem",
+      "value": 515.0,
+      "verified": true,
+      "source": "Holcim Climate Report"
+    },
+    {
+      "issuer_id": "HOLCIM",
+      "year": 2025,
+      "kpi_name": "Scope 1 Net CO2 Emissions Intensity",
+      "kpi_unit": "kgCO2/t.cem",
+      "value": 508.0,
+      "verified": true,
+      "source": "Holcim Climate Report"
+    },
+    {
+      "issuer_id": "CHANEL",
+      "year": 2019,
+      "kpi_name": "Scope 1 & 2 Absolute GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 102.0,
+      "verified": true,
+      "source": "Chanel Sustainability Report"
+    },
+    {
+      "issuer_id": "CHANEL",
+      "year": 2020,
+      "kpi_name": "Scope 1 & 2 Absolute GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 91.0,
+      "verified": true,
+      "source": "Chanel Sustainability Report"
+    },
+    {
+      "issuer_id": "CHANEL",
+      "year": 2021,
+      "kpi_name": "Scope 1 & 2 Absolute GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 84.0,
+      "verified": true,
+      "source": "Chanel Sustainability Report"
+    },
+    {
+      "issuer_id": "CHANEL",
+      "year": 2022,
+      "kpi_name": "Scope 1 & 2 Absolute GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 76.0,
+      "verified": true,
+      "source": "Chanel Sustainability Report"
+    },
+    {
+      "issuer_id": "CHANEL",
+      "year": 2023,
+      "kpi_name": "Scope 1 & 2 Absolute GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 69.0,
+      "verified": true,
+      "source": "Chanel Sustainability Report"
+    },
+    {
+      "issuer_id": "CHANEL",
+      "year": 2024,
+      "kpi_name": "Scope 1 & 2 Absolute GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 64.0,
+      "verified": true,
+      "source": "Chanel Sustainability Report"
+    },
+    {
+      "issuer_id": "CHANEL",
+      "year": 2025,
+      "kpi_name": "Scope 1 & 2 Absolute GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 59.0,
+      "verified": true,
+      "source": "Chanel Sustainability Report"
+    },
+    {
+      "issuer_id": "TESCO",
+      "year": 2019,
+      "kpi_name": "Scope 1 & 2 Absolute GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 1650.0,
+      "verified": true,
+      "source": "Tesco Annual Report"
+    },
+    {
+      "issuer_id": "TESCO",
+      "year": 2020,
+      "kpi_name": "Scope 1 & 2 Absolute GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 1480.0,
+      "verified": true,
+      "source": "Tesco Annual Report"
+    },
+    {
+      "issuer_id": "TESCO",
+      "year": 2021,
+      "kpi_name": "Scope 1 & 2 Absolute GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 1320.0,
+      "verified": true,
+      "source": "Tesco Annual Report"
+    },
+    {
+      "issuer_id": "TESCO",
+      "year": 2022,
+      "kpi_name": "Scope 1 & 2 Absolute GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 1180.0,
+      "verified": true,
+      "source": "Tesco Annual Report"
+    },
+    {
+      "issuer_id": "TESCO",
+      "year": 2023,
+      "kpi_name": "Scope 1 & 2 Absolute GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 1090.0,
+      "verified": true,
+      "source": "Tesco Annual Report"
+    },
+    {
+      "issuer_id": "TESCO",
+      "year": 2024,
+      "kpi_name": "Scope 1 & 2 Absolute GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 1010.0,
+      "verified": true,
+      "source": "Tesco Annual Report"
+    },
+    {
+      "issuer_id": "TESCO",
+      "year": 2025,
+      "kpi_name": "Scope 1 & 2 Absolute GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 955.0,
+      "verified": true,
+      "source": "Tesco Annual Report"
+    },
+    {
+      "issuer_id": "JBS",
+      "year": 2019,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "tCO2e/t.prod",
+      "value": 0.38,
+      "verified": true,
+      "source": "JBS Sustainability Report"
+    },
+    {
+      "issuer_id": "JBS",
+      "year": 2020,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "tCO2e/t.prod",
+      "value": 0.376,
+      "verified": true,
+      "source": "JBS Sustainability Report"
+    },
+    {
+      "issuer_id": "JBS",
+      "year": 2021,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "tCO2e/t.prod",
+      "value": 0.372,
+      "verified": true,
+      "source": "JBS Sustainability Report"
+    },
+    {
+      "issuer_id": "JBS",
+      "year": 2022,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "tCO2e/t.prod",
+      "value": 0.369,
+      "verified": true,
+      "source": "JBS Sustainability Report"
+    },
+    {
+      "issuer_id": "JBS",
+      "year": 2023,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "tCO2e/t.prod",
+      "value": 0.365,
+      "verified": true,
+      "source": "JBS Sustainability Report"
+    },
+    {
+      "issuer_id": "JBS",
+      "year": 2024,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "tCO2e/t.prod",
+      "value": 0.361,
+      "verified": true,
+      "source": "JBS Sustainability Report"
+    },
+    {
+      "issuer_id": "JBS",
+      "year": 2025,
+      "kpi_name": "Scope 1 & 2 GHG Emissions Intensity",
+      "kpi_unit": "tCO2e/t.prod",
+      "value": 0.358,
+      "verified": true,
+      "source": "JBS Sustainability Report"
+    },
+    {
+      "issuer_id": "TEVA",
+      "year": 2019,
+      "kpi_name": "Absolute Scope 1 & 2 GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 820.0,
+      "verified": true,
+      "source": "Teva ESG Progress Report"
+    },
+    {
+      "issuer_id": "TEVA",
+      "year": 2020,
+      "kpi_name": "Absolute Scope 1 & 2 GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 785.0,
+      "verified": true,
+      "source": "Teva ESG Progress Report"
+    },
+    {
+      "issuer_id": "TEVA",
+      "year": 2021,
+      "kpi_name": "Absolute Scope 1 & 2 GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 745.0,
+      "verified": true,
+      "source": "Teva ESG Progress Report"
+    },
+    {
+      "issuer_id": "TEVA",
+      "year": 2022,
+      "kpi_name": "Absolute Scope 1 & 2 GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 702.0,
+      "verified": true,
+      "source": "Teva ESG Progress Report"
+    },
+    {
+      "issuer_id": "TEVA",
+      "year": 2023,
+      "kpi_name": "Absolute Scope 1 & 2 GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 660.0,
+      "verified": true,
+      "source": "Teva ESG Progress Report"
+    },
+    {
+      "issuer_id": "TEVA",
+      "year": 2024,
+      "kpi_name": "Absolute Scope 1 & 2 GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 625.0,
+      "verified": true,
+      "source": "Teva ESG Progress Report"
+    },
+    {
+      "issuer_id": "TEVA",
+      "year": 2025,
+      "kpi_name": "Absolute Scope 1 & 2 GHG Emissions",
+      "kpi_unit": "ktCO2e",
+      "value": 592.0,
+      "verified": true,
+      "source": "Teva ESG Progress Report"
+    }
+  ]
+}
